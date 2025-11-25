@@ -3,7 +3,7 @@ from PyPDF2 import PdfReader
 
 st.set_page_config(page_title="PDF Text Extractor", layout="wide")
 
-st.title("📄 PDF Text Extractor using PyPDF2")
+st.title("📄 Lakhan, pdf to text converter ")
 st.write("Upload a PDF file and extract text page by page.")
 
 uploaded_file = st.file_uploader("Upload PDF", type=["pdf"])
